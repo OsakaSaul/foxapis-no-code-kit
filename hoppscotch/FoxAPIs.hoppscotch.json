@@ -1,0 +1,109 @@
+{
+  "v": 6,
+  "name": "FoxAPIs",
+  "folders": [],
+  "requests": [
+    {
+      "v": "11",
+      "name": "New Form D raises",
+      "method": "GET",
+      "endpoint": "<<baseUrl>>/v1/raises/form-d/list",
+      "params": [
+        {
+          "key": "state",
+          "value": "CA",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "limit",
+          "value": "10",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "bearer",
+        "authActive": true,
+        "token": "<<apiKey>>"
+      },
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {}
+    },
+    {
+      "v": "11",
+      "name": "Layoff notices",
+      "method": "GET",
+      "endpoint": "<<baseUrl>>/v1/layoffs/list",
+      "params": [
+        {
+          "key": "limit",
+          "value": "10",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "bearer",
+        "authActive": true,
+        "token": "<<apiKey>>"
+      },
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {}
+    },
+    {
+      "v": "11",
+      "name": "Company search",
+      "method": "GET",
+      "endpoint": "<<baseUrl>>/v1/companies/search",
+      "params": [
+        {
+          "key": "q",
+          "value": "Acme",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "page_size",
+          "value": "5",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "bearer",
+        "authActive": true,
+        "token": "<<apiKey>>"
+      },
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {}
+    }
+  ],
+  "auth": {
+    "authType": "inherit",
+    "authActive": true
+  },
+  "headers": [],
+  "variables": []
+}

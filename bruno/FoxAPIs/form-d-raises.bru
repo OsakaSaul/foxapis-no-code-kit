@@ -1,0 +1,16 @@
+meta {
+  name: New Form D raises
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/v1/raises/form-d/list?state=CA&limit=10
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{apiKey}}
+}
+

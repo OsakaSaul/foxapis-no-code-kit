@@ -1,0 +1,16 @@
+meta {
+  name: Layoff notices
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/v1/layoffs/list?limit=10
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{apiKey}}
+}
+
